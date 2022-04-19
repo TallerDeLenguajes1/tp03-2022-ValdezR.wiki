@@ -1,1 +1,3 @@
-Las diferencias entre memoria estatica y dinamica son
+# Diferencias
+## Caracteristicas
+### Cuando usar
