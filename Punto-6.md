@@ -1,0 +1,1 @@
+Las diferencias entre memoria estatica y dinamica son
