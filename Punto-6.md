@@ -1,4 +1,4 @@
-**# Diferencias**
+**##  Diferencias**
 La diferencia entre la memoria Estática y Dinámica, es que en esta ultima, su tamaño puede variar en tiempo de ejecución del programa, en cambio, en la memoria estática es el espacio de memoria que se crea al declarar la variable de cualquier tipo de dato.
  
 **##  Características**
