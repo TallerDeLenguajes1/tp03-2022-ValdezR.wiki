@@ -1,3 +1,4 @@
 # Diferencias
-## Caracteristicas
-### Cuando usar
+
+# Caracteristicas
+# Cuando usar
